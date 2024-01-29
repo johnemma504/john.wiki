@@ -22,9 +22,13 @@ Passing the N10-008 is just the beginning! To land your dream networking job, tr
 •	Seek Volunteer Opportunities: Offer your skills to non-profit organizations or local initiatives. Gain valuable experience while giving back to the community.
 •	Network, Network, Network: Attend industry events, conferences, and meetups. Connect with professionals in your desired field, build relationships, and learn from their experiences.
 ## Frequently Asked Questions:
-•	What is the passing score for the N10-008 exam? You need a score of 720 or higher on a scale of 500-900 to pass.
-•	How long does the exam take? You have 90 minutes to complete the exam, which consists of approximately 80 multiple-choice and performance-based questions.
-•	What are the prerequisites for taking the exam? There are no official prerequisites, but having basic IT knowledge is recommended.
-•	How much does the exam cost? The exam fee varies depending on your location and testing center. Expect to pay around $300 USD.
+•	What is the passing score for the N10-008 exam? 
+You need a score of 720 or higher on a scale of 500-900 to pass.
+•	How long does the exam take? 
+You have 90 minutes to complete the exam, which consists of approximately 80 multiple-choice and performance-based questions.
+•	What are the prerequisites for taking the exam? 
+There are no official prerequisites, but having basic IT knowledge is recommended.
+•	How much does the exam cost? 
+The exam fee varies depending on your location and testing center. Expect to pay around $300 USD.
 ## Conclusion: Your Networked Future Awaits
 Conquering the N10-008 exam is more than just checking a box – it's your gateway to a thriving career in networking. Armed with the knowledge, skills, and proactive approach outlined in this guide, you'll confidently navigate the ever-evolving world of networks and land your dream job. Remember, the journey is just as important as the destination.
